@@ -6,3 +6,5 @@
 
 Use this experimental branch:
 * github: https://github.com/ponyatov/xl/tree/py
+
+[[XL Axioms]]
