@@ -1,10 +1,20 @@
-## node types
+## [[Node]] types
 
-1. [[Integer]]: Numbers like `1234`
-2. [[Real]]: Numbers like `3.1415`
-3. [[Text]]: Literals such as `"ABC"` or `'X'`
-4. [[Name]]s and Symbols: Names contain letters and digits, like `HelloWorld` or `X0`, symbols contain other characters such as `;` or `->`
-5. [[Prefix]]: Adjacent nodes where the first one defines the operation, such as `sin x` or `-3`.
-6. [[Postfix]]: Adjacent nodes where the second one defines the operation, such as `3!` (factorial of 3) or `24in` (24 inches)
-7. [[Infix]]: Adjacent nodes separated by a name or symbol which defines the operation, such as `3+4` or `X and Y`
-8. [[Block]]: A node surrounded by separators, such as `(24-3)` or the second half of the prefix `A[3]`.
+Internally, XL parses source input into a parse tree containing only 8 node types.
+
+* Four node types represent [[Leaf]]s in the parse tree:
+
+ 1. [[Integer]] nodes represents **integer numbers** such as `123`.
+ 2. [[Real]] nodes represent **floating-point numbers** such as `3.1415`.
+ 3. [[Text]] nodes represent **textual data** such as `"ABC"`
+ 4. [[Name]] nodes represent **names and symbols** such as `ABC` or `<<`
+
+* Four other node types represent [[Inner]] nodes in the parse tree:
+
+ 5. [[Infix]] nodes represent notations such as `A+B` or `A and B`, separated by a name or symbol which defines the operation
+ 6. [[Prefix]] nodes represent notations such as `+A` or `sin A`, where the first one defines the operation
+ 7. [[Postfix]] nodes represent notations such as `3%` or `5 km`, where the second one defines the operation
+ 8. [[Block]] nodes represent notations such as `(A)`, `[A]` or `{A}`.
+
+* [[Block]] nodes are used to represent **indentation** in the source code.
+* [[Infix]] nodes are used to represent **line breaks** in the source code.
