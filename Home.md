@@ -9,6 +9,7 @@ Use this experimental branch:
 
 ## Contents
 
+* [[XL language specification]]
 * [[XL Axioms]]
 * [[node types]]
 * [[Porting]] to Python or any other language
