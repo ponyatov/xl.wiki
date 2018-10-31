@@ -9,6 +9,7 @@ Use this experimental branch:
 
 ## Contents
 
+* [[xlr-talk Google group]]
 * [[XL language specification]]
 * [[XL Axioms]]
 * [[node types]]
